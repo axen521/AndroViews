@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gölge: Alttaki V -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#7f444444"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,54 L54,76 L68,54" />
+
+    <!-- Λ: Ana şekil -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#7FFFFFFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,54 L54,32 L68,54" />
+
+    <!-- Sonradan eklenmiş yatay çizgi: A'yı oluşturur -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#bfFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M47,48 L69,48" />
+
+</vector>

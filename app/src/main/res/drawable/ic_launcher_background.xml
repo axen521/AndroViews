@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+android:width="108dp"
+android:height="108dp"
+android:viewportWidth="108"
+android:viewportHeight="108">
+
+<!-- Arka Plan -->
+<path
+    android:fillColor="#80a8e5"
+    android:pathData="M0,0h108v108h-108z" />
+
+<!-- 1. Sol Üst: Çok silik, uzak ve ince parça -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.25"
+    android:strokeWidth="1.8"
+    android:strokeLineCap="round"
+    android:pathData="M26,24 L37,24" />
+
+<!-- 2. Sağ Üst: Orta boy, hafif belirgin -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.55"
+    android:strokeWidth="2.8"
+    android:strokeLineCap="round"
+    android:pathData="M68,27 L82,27" />
+
+
+
+<!-- 4. Sağ Orta-Üst: Uzun ve orta opaklıkta -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.45"
+    android:strokeWidth="2.2"
+    android:strokeLineCap="round"
+    android:pathData="M60,38 L78,38" />
+
+<!-- 5. Tam Merkez / Sol: Kalın ve vurucu parça -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.9"
+    android:strokeWidth="4.8"
+    android:strokeLineCap="round"
+    android:pathData="M27,53 L40,53" />
+
+<!-- 6. Tam Merkez / Sağ: Derinlik hissi veren soluk parça -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.35"
+    android:strokeWidth="2.0"
+    android:strokeLineCap="round"
+    android:pathData="M66,60 L75,60" />
+
+<!-- 7. Sol Alt: Geniş ve orta kalınlıkta -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.65"
+    android:strokeWidth="3.2"
+    android:strokeLineCap="round"
+    android:pathData="M30,68 L48,68" />
+
+<!-- 8. Sağ Alt: Kısa ama çok net ön plan parçası -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.9"
+    android:strokeWidth="4.3"
+    android:strokeLineCap="round"
+    android:pathData="M62,72 L73,72" />
+
+<!-- 9. En Alt Kenar: Uzakta süzülen ince detay -->
+<path
+    android:fillColor="@android:color/transparent"
+    android:strokeColor="#CCE0FF"
+    android:strokeAlpha="0.3"
+    android:strokeWidth="1.5"
+    android:strokeLineCap="round"
+    android:pathData="M44,81 L57,81" />
+
+    <!-- 3. Sol altta daha belirgin ve kalın parça -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#CCE0FF"
+        android:strokeAlpha="1"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M24,32 L42,32" />
+
+</vector>
