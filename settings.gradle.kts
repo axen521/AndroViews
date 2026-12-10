@@ -23,6 +23,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AndroViews"
-include("app") // DİKKAT!!!, github üzerinde bu kodun bulunmaması lazım yoksa proje derlenmez
-// gerekirse github push yaparken silmelisin
+//include("app") // DİKKAT!!!, github üzerinde bu kodun bulunmaması lazım yoksa proje derlenmez
+//// gerekirse github push yaparken silmelisin
 include(":AndroViews")
