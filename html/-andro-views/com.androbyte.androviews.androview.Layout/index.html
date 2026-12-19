@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.androbyte.androviews.androview.Layout</title>
+    <link href="../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer="defer"></script>
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../index.html" tabindex="1">
+                    AndroViews
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true"
+                        data-filter=":AndroViews/release">release</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":AndroViews/release"
+                                       data-filter=":AndroViews/release"/>
+                                <span class="checkbox--icon"></span>
+                                release
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    AndroViews
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageIds="AndroViews::com.androbyte.androviews.androview.Layout////PointingToDeclaration//-307683362">
+  <div class="breadcrumbs"><a href="../../index.html">AndroViews</a><span class="delimiter">/</span><span class="current">com.androbyte.androviews.androview.Layout</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-2045192275%2FClasslikes%2F-307683362" anchor-label="RatioFixValueFunction" id="-2045192275%2FClasslikes%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-ratio-fix-value-function/index.html"><span>Ratio</span><wbr></wbr><span>Fix</span><wbr></wbr><span>Value</span><wbr></wbr><span><span>Function</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2045192275%2FClasslikes%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-ratio-fix-value-function/index.html">RatioFixValueFunction</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>ratio<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-ratio/index.html">Ratio</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="EXTENSION_FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1617879201%2FFunctions%2F-307683362" anchor-label="applyRatio" id="1617879201%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="apply-ratio.html"><span>apply</span><wbr></wbr><span><span>Ratio</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1617879201%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="apply-ratio.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="apply-ratio.html">T</a><span class="token punctuation">.</span><a href="apply-ratio.html"><span class="token function">applyRatio</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">fullRatio<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-full-ratio/index.html">FullRatio</a></span></span><span class="token punctuation">)</span></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="apply-ratio.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="apply-ratio.html">T</a><span class="token punctuation">.</span><a href="apply-ratio.html"><span class="token function">applyRatio</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">ratio<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-ratio/index.html">Ratio</a><span class="token punctuation">, </span></span><span class="parameter ">ratioFixValue<span class="token operator">: </span><a href="-ratio-fix-value-function/index.html">RatioFixValueFunction</a><span class="token punctuation">.</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="../com.androbyte.androviews.types/-full-ratio/index.html">FullRatio</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-606627203%2FFunctions%2F-307683362" anchor-label="applyResolution" id="-606627203%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="apply-resolution.html"><span>apply</span><wbr></wbr><span><span>Resolution</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-606627203%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="apply-resolution.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="apply-resolution.html">T</a><span class="token punctuation">.</span><a href="apply-resolution.html"><span class="token function">applyResolution</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">resolution<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-resolution/index.html">Resolution</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-257530051%2FFunctions%2F-307683362" anchor-label="elevation" id="-257530051%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="elevation.html"><span><span>elevation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-257530051%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="elevation.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="elevation.html">T</a><span class="token punctuation">.</span><a href="elevation.html"><span class="token function">elevation</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">elevation<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="elevation.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-44050157%2FFunctions%2F-307683362" anchor-label="ensureLayoutParams" id="-44050157%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ensure-layout-params.html"><span>ensure</span><wbr></wbr><span>Layout</span><wbr></wbr><span><span>Params</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-44050157%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="ensure-layout-params.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="ensure-layout-params.html">T</a><span class="token punctuation">.</span><a href="ensure-layout-params.html"><span class="token function">ensureLayoutParams</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/view/ViewGroup.LayoutParams.html">ViewGroup.LayoutParams</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="511757967%2FFunctions%2F-307683362" anchor-label="getH" id="511757967%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-h.html"><span>get</span><wbr></wbr><span><span>H</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="511757967%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="get-h.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="get-h.html">T</a><span class="token punctuation">.</span><a href="get-h.html"><span class="token function">getH</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/-get/index.html">IntegerValue.Get</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="532924064%2FFunctions%2F-307683362" anchor-label="getW" id="532924064%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-w.html"><span>get</span><wbr></wbr><span><span>W</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="532924064%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="get-w.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="get-w.html">T</a><span class="token punctuation">.</span><a href="get-w.html"><span class="token function">getW</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/-get/index.html">IntegerValue.Get</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-752256510%2FFunctions%2F-307683362" anchor-label="gone" id="-752256510%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="gone.html"><span><span>gone</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-752256510%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="gone.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="gone.html">T</a><span class="token punctuation">.</span><a href="gone.html"><span class="token function">gone</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="gone.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="958976092%2FFunctions%2F-307683362" anchor-label="invisible" id="958976092%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="invisible.html"><span><span>invisible</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="958976092%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="invisible.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="invisible.html">T</a><span class="token punctuation">.</span><a href="invisible.html"><span class="token function">invisible</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="invisible.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-21863666%2FFunctions%2F-307683362" anchor-label="setH" id="-21863666%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-h.html"><span>set</span><wbr></wbr><span><span>H</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-21863666%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-h.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-h.html">T</a><span class="token punctuation">.</span><a href="set-h.html"><span class="token function">setH</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">h<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-h.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-h.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-h.html">T</a><span class="token punctuation">.</span><a href="set-h.html"><span class="token function">setH</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">paramH<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-lay-params/index.html">LayParams</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-h.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="254358386%2FFunctions%2F-307683362" anchor-label="setMargins" id="254358386%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-margins.html"><span>set</span><wbr></wbr><span><span>Margins</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="254358386%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-margins.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-margins.html">T</a><span class="token punctuation">.</span><a href="set-margins.html"><span class="token function">setMargins</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">all<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-margins.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-margins.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-margins.html">T</a><span class="token punctuation">.</span><a href="set-margins.html"><span class="token function">setMargins</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">horizontal<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token punctuation">, </span></span><span class="parameter ">vertical<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-margins.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-margins.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-margins.html">T</a><span class="token punctuation">.</span><a href="set-margins.html"><span class="token function">setMargins</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">left<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">top<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">right<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">bottom<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()</span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-margins.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-201693826%2FFunctions%2F-307683362" anchor-label="setPadding" id="-201693826%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-padding.html"><span>set</span><wbr></wbr><span><span>Padding</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-201693826%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-padding.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-padding.html">T</a><span class="token punctuation">.</span><a href="set-padding.html"><span class="token function">setPadding</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">all<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-padding.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-padding.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-padding.html">T</a><span class="token punctuation">.</span><a href="set-padding.html"><span class="token function">setPadding</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">horizontal<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token punctuation">, </span></span><span class="parameter ">vertical<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-padding.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-padding.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-padding.html">T</a><span class="token punctuation">.</span><a href="set-padding.html"><span class="token function">setPadding</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">left<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">top<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">right<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()<span class="token punctuation">, </span></span><span class="parameter ">bottom<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token operator"> = </span>0.px()</span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-padding.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="521124718%2FFunctions%2F-307683362" anchor-label="setSize" id="521124718%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-size.html"><span>set</span><wbr></wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="521124718%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-size.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-size.html">T</a><span class="token punctuation">.</span><a href="set-size.html"><span class="token function">setSize</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">size<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-size.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-size.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-size.html">T</a><span class="token punctuation">.</span><a href="set-size.html"><span class="token function">setSize</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">params<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-lay-params/index.html">LayParams</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-size.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-size.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-size.html">T</a><span class="token punctuation">.</span><a href="set-size.html"><span class="token function">setSize</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">w<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a><span class="token punctuation">, </span></span><span class="parameter ">h<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-size.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-size.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-size.html">T</a><span class="token punctuation">.</span><a href="set-size.html"><span class="token function">setSize</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">paramW<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-lay-params/index.html">LayParams</a><span class="token punctuation">, </span></span><span class="parameter ">paramH<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-lay-params/index.html">LayParams</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-size.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-841041490%2FFunctions%2F-307683362" anchor-label="setW" id="-841041490%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-w.html"><span>set</span><wbr></wbr><span><span>W</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-841041490%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-w.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-w.html">T</a><span class="token punctuation">.</span><a href="set-w.html"><span class="token function">setW</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">w<span class="token operator">: </span><a href="../com.androbyte.androviews/-ınteger-value/index.html">IntegerValue</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-w.html">T</a></div><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set-w.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="set-w.html">T</a><span class="token punctuation">.</span><a href="set-w.html"><span class="token function">setW</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">paramW<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-lay-params/index.html">LayParams</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="set-w.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1222366761%2FFunctions%2F-307683362" anchor-label="visibility" id="-1222366761%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="visibility.html"><span><span>visibility</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1222366761%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="visibility.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="visibility.html">T</a><span class="token punctuation">.</span><a href="visibility.html"><span class="token function">visibility</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">visibility<span class="token operator">: </span><a href="../com.androbyte.androviews.types/-visibility/index.html">Visibility</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="visibility.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-105461257%2FFunctions%2F-307683362" anchor-label="visible" id="-105461257%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="visible.html"><span><span>visible</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-105461257%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="visible.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="visible.html">T</a><span class="token punctuation">.</span><a href="visible.html"><span class="token function">visible</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="visible.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1936805862%2FFunctions%2F-307683362" anchor-label="weight" id="-1936805862%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="weight.html"><span><span>weight</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1936805862%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="weight.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="weight.html">T</a><span class="token punctuation">.</span><a href="weight.html"><span class="token function">weight</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">weight<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="weight.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="859389466%2FFunctions%2F-307683362" anchor-label="zIndex" id="859389466%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="z-ındex.html"><span>z</span><wbr></wbr><span><span>Index</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="859389466%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="z-ındex.html">T</a><span class="token operator"> : </span><a href="../com.androbyte.androviews/-andro-view/index.html">AndroView</a><span class="token operator">&gt; </span><a href="z-ındex.html">T</a><span class="token punctuation">.</span><a href="z-ındex.html"><span class="token function">zIndex</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">elevation<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="z-ındex.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

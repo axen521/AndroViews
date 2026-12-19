@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>AndroViews</title>
+    <link href="images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="scripts/sourceset_dependencies.js" async="async"></script>
+<link href="styles/style.css" rel="Stylesheet">
+<link href="styles/main.css" rel="Stylesheet">
+<link href="styles/prism.css" rel="Stylesheet">
+<link href="styles/logo-styles.css" rel="Stylesheet">
+<link href="ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="ui-kit/ui-kit.min.js" defer="defer"></script>
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="index.html" tabindex="1">
+                    AndroViews
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true"
+                        data-filter=":AndroViews/release">release</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":AndroViews/release"
+                                       data-filter=":AndroViews/release"/>
+                                <span class="checkbox--icon"></span>
+                                release
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    AndroViews
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" id="content" pageIds="AndroViews::////PointingToDeclaration//-307683362">
+  <div class="breadcrumbs"></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Andro</span><wbr></wbr><span><span>Views</span></span></h1>
+  </div>
+  <h2 class="">Packages</h2>
+  <div class="table"><a data-name="-915742117%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews" id="-915742117%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews/index.html">com.androbyte.androviews</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-915742117%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-833459738%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.androview" id="-833459738%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.androview/index.html">com.androbyte.androviews.androview</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-833459738%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-265936298%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.androview.Layout" id="-265936298%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.androview.Layout/index.html">com.androbyte.androviews.androview.Layout</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-265936298%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="1687269682%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.helpers" id="1687269682%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.helpers/index.html">com.androbyte.androviews.helpers</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1687269682%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="986054182%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.templates" id="986054182%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.templates/index.html">com.androbyte.androviews.templates</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="986054182%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="775676134%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types" id="775676134%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types/index.html">com.androbyte.androviews.types</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="775676134%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="1035459333%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.browserview" id="1035459333%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.browserview/index.html">com.androbyte.androviews.types.browserview</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1035459333%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="122853158%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.flexplayer" id="122853158%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.flexplayer/index.html">com.androbyte.androviews.types.flexplayer</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="122853158%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-161997223%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.glow" id="-161997223%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.glow/index.html">com.androbyte.androviews.types.glow</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-161997223%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="973129526%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.layout" id="973129526%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.layout/index.html">com.androbyte.androviews.types.layout</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="973129526%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="694879588%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.notice" id="694879588%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.notice/index.html">com.androbyte.androviews.types.notice</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="694879588%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="374709752%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.screen" id="374709752%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.screen/index.html">com.androbyte.androviews.types.screen</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="374709752%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-145547207%2FPackages%2F-307683362" anchor-label="com.androbyte.androviews.types.shimmer" id="-145547207%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.androviews.types.shimmer/index.html">com.androbyte.androviews.types.shimmer</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-145547207%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-943306000%2FPackages%2F-307683362" anchor-label="com.androbyte.browserview" id="-943306000%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.browserview/index.html">com.androbyte.browserview</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-943306000%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="890306011%2FPackages%2F-307683362" anchor-label="com.androbyte.flexplayer" id="890306011%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.flexplayer/index.html">com.androbyte.flexplayer</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="890306011%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-618116469%2FPackages%2F-307683362" anchor-label="com.androbyte.flexplayer.extensions" id="-618116469%2FPackages%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+    <div class="table-row table-row_platform-tagged" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="-andro-views/com.androbyte.flexplayer.extensions/index.html">com.androbyte.flexplayer.extensions</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-618116469%2FPackages%2F-307683362"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right platform-tags--wrapper">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">release</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

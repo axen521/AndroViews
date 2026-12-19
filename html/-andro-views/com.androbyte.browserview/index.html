@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.androbyte.browserview</title>
+    <link href="../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer="defer"></script>
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../index.html" tabindex="1">
+                    AndroViews
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true"
+                        data-filter=":AndroViews/release">release</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":AndroViews/release"
+                                       data-filter=":AndroViews/release"/>
+                                <span class="checkbox--icon"></span>
+                                release
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    AndroViews
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageIds="AndroViews::com.androbyte.browserview////PointingToDeclaration//-307683362">
+  <div class="breadcrumbs"><a href="../../index.html">AndroViews</a><span class="delimiter">/</span><span class="current">com.androbyte.browserview</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-1556822299%2FClasslikes%2F-307683362" anchor-label="BrowserView" id="-1556822299%2FClasslikes%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-browser-view/index.html"><span>Browser</span><wbr></wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1556822299%2FClasslikes%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">var </span>webView<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/webkit/WebView.html">WebView</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>initialUrl<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span><span class="token string">&quot;https://www.google.com&quot;</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>updateUI<span class="token operator">: </span><span class="token punctuation">(</span><a href="https://developer.android.com/reference/kotlin/android/webkit/WebView.html">WebView</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-985250426%2FClasslikes%2F-307683362" anchor-label="SearchEngine" id="-985250426%2FClasslikes%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-search-engine/index.html"><span>Search</span><wbr></wbr><span><span>Engine</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-985250426%2FClasslikes%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-search-engine/index.html">SearchEngine</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-search-engine/index.html">SearchEngine</a><span class="token operator">&gt; </span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="EXTENSION_FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="386285437%2FFunctions%2F-307683362" anchor-label="attachToBackButton" id="386285437%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="attach-to-back-button.html"><span>attach</span><wbr></wbr><span>To</span><wbr></wbr><span>Back</span><wbr></wbr><span><span>Button</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="386285437%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="attach-to-back-button.html"><span class="token function">attachToBackButton</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">activity<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/androidx/activity/ComponentActivity.html">ComponentActivity</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1942811232%2FFunctions%2F-307683362" anchor-label="bindToLifecycle" id="-1942811232%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="bind-to-lifecycle.html"><span>bind</span><wbr></wbr><span>To</span><wbr></wbr><span><span>Lifecycle</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1942811232%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="bind-to-lifecycle.html"><span class="token function">bindToLifecycle</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lifecycleOwner<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="510504721%2FFunctions%2F-307683362" anchor-label="cancelFileUpload" id="510504721%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="cancel-file-upload.html"><span>cancel</span><wbr></wbr><span>File</span><wbr></wbr><span><span>Upload</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="510504721%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="cancel-file-upload.html"><span class="token function">cancelFileUpload</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="651791133%2FFunctions%2F-307683362" anchor-label="canGoBack" id="651791133%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="can-go-back.html"><span>can</span><wbr></wbr><span>Go</span><wbr></wbr><span><span>Back</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="651791133%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="can-go-back.html"><span class="token function">canGoBack</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-398751321%2FFunctions%2F-307683362" anchor-label="canGoForward" id="-398751321%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="can-go-forward.html"><span>can</span><wbr></wbr><span>Go</span><wbr></wbr><span><span>Forward</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-398751321%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="can-go-forward.html"><span class="token function">canGoForward</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="539903375%2FFunctions%2F-307683362" anchor-label="clearCache" id="539903375%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-cache.html"><span>clear</span><wbr></wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="539903375%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="clear-cache.html"><span class="token function">clearCache</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2060239972%2FFunctions%2F-307683362" anchor-label="clearCookies" id="-2060239972%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-cookies.html"><span>clear</span><wbr></wbr><span><span>Cookies</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2060239972%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="clear-cookies.html"><span class="token function">clearCookies</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="968085639%2FFunctions%2F-307683362" anchor-label="clearFindMatches" id="968085639%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-find-matches.html"><span>clear</span><wbr></wbr><span>Find</span><wbr></wbr><span><span>Matches</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="968085639%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="clear-find-matches.html"><span class="token function">clearFindMatches</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1364200735%2FFunctions%2F-307683362" anchor-label="clearHistory" id="-1364200735%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear-history.html"><span>clear</span><wbr></wbr><span><span>History</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1364200735%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="clear-history.html"><span class="token function">clearHistory</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="301443381%2FFunctions%2F-307683362" anchor-label="closeTab" id="301443381%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="close-tab.html"><span>close</span><wbr></wbr><span><span>Tab</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="301443381%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="close-tab.html"><span class="token function">closeTab</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">index<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-ınt/index.html">Int</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2112072727%2FFunctions%2F-307683362" anchor-label="closeTabButton" id="-2112072727%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="close-tab-button.html"><span>close</span><wbr></wbr><span>Tab</span><wbr></wbr><span><span>Button</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2112072727%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="close-tab-button.html"><span class="token function">closeTabButton</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1899011515%2FFunctions%2F-307683362" anchor-label="createBrowserView" id="1899011515%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="create-browser-view.html"><span>create</span><wbr></wbr><span>Browser</span><wbr></wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1899011515%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="https://developer.android.com/reference/kotlin/android/view/ViewGroup.html">ViewGroup</a><span class="token punctuation">.</span><a href="create-browser-view.html"><span class="token function">createBrowserView</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">initialUrl<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span><span class="token string">&quot;https://www.google.com&quot;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-browser-view/index.html">BrowserView</a></div><div class="symbol monospace"><span class="token keyword">fun </span><a href="https://developer.android.com/reference/kotlin/android/view/ViewGroup.html">ViewGroup</a><span class="token punctuation">.</span><a href="create-browser-view.html"><span class="token function">createBrowserView</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">initialUrl<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span><span class="token string">&quot;https://www.google.com&quot;</span><span class="token punctuation">, </span></span><span class="parameter ">activity<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/androidx/activity/ComponentActivity.html">ComponentActivity</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-browser-view/index.html">BrowserView</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1530016585%2FFunctions%2F-307683362" anchor-label="createTab" id="-1530016585%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="create-tab.html"><span>create</span><wbr></wbr><span><span>Tab</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1530016585%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="create-tab.html"><span class="token function">createTab</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-ınt/index.html">Int</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1098836088%2FFunctions%2F-307683362" anchor-label="destroy" id="1098836088%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="destroy.html"><span><span>destroy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1098836088%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="destroy.html"><span class="token function">destroy</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1360348884%2FFunctions%2F-307683362" anchor-label="enableDownloads" id="-1360348884%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="enable-downloads.html"><span>enable</span><wbr></wbr><span><span>Downloads</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1360348884%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="enable-downloads.html"><span class="token function">enableDownloads</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">onDownloadRequested<span class="token operator">: </span><span class="token punctuation">(</span>url<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span>userAgent<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span>contentDisposition<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span>mimeType<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-848744168%2FFunctions%2F-307683362" anchor-label="enableFileUpload" id="-848744168%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="enable-file-upload.html"><span>enable</span><wbr></wbr><span>File</span><wbr></wbr><span><span>Upload</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-848744168%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="enable-file-upload.html"><span class="token function">enableFileUpload</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">onPickFiles<span class="token operator">: </span><span class="token punctuation">(</span>intent<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Intent.html">Intent</a><span class="token punctuation">, </span>onResult<span class="token operator">: </span><span class="token punctuation">(</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-array/index.html">Array</a><span class="token operator">&lt;</span><a href="https://developer.android.com/reference/kotlin/android/net/Uri.html">Uri</a><span class="token operator">&gt;</span><span class="token operator">?</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2089208207%2FFunctions%2F-307683362" anchor-label="evalJs" id="-2089208207%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="eval-js.html"><span>eval</span><wbr></wbr><span><span>Js</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2089208207%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="eval-js.html"><span class="token function">evalJs</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">script<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">onResult<span class="token operator">: </span><span class="token punctuation">(</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="185257373%2FFunctions%2F-307683362" anchor-label="findInPage" id="185257373%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="find-ın-page.html"><span>find</span><wbr></wbr><span>In</span><wbr></wbr><span><span>Page</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="185257373%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="find-ın-page.html"><span class="token function">findInPage</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">query<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="852960939%2FFunctions%2F-307683362" anchor-label="findNext" id="852960939%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="find-next.html"><span>find</span><wbr></wbr><span><span>Next</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="852960939%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="find-next.html"><span class="token function">findNext</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">forward<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1096972190%2FFunctions%2F-307683362" anchor-label="getEngineUrl" id="-1096972190%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-engine-url.html"><span>get</span><wbr></wbr><span>Engine</span><wbr></wbr><span><span>Url</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1096972190%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-search-engine/index.html">SearchEngine</a><span class="token punctuation">.</span><a href="get-engine-url.html"><span class="token function">getEngineUrl</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1973984311%2FFunctions%2F-307683362" anchor-label="goBack" id="-1973984311%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="go-back.html"><span>go</span><wbr></wbr><span><span>Back</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1973984311%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="go-back.html"><span class="token function">goBack</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-635641477%2FFunctions%2F-307683362" anchor-label="goForward" id="-635641477%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="go-forward.html"><span>go</span><wbr></wbr><span><span>Forward</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-635641477%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="go-forward.html"><span class="token function">goForward</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="399655084%2FFunctions%2F-307683362" anchor-label="loadOldTab" id="399655084%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="load-old-tab.html"><span>load</span><wbr></wbr><span>Old</span><wbr></wbr><span><span>Tab</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="399655084%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="load-old-tab.html"><span class="token function">loadOldTab</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tabIndex<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-ınt/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-ınt/index.html">Int</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="264370557%2FFunctions%2F-307683362" anchor-label="loadUrl" id="264370557%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="load-url.html"><span>load</span><wbr></wbr><span><span>Url</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="264370557%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="load-url.html"><span class="token function">loadUrl</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">url<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="819150529%2FFunctions%2F-307683362" anchor-label="newTabButton" id="819150529%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="new-tab-button.html"><span>new</span><wbr></wbr><span>Tab</span><wbr></wbr><span><span>Button</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="819150529%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="new-tab-button.html"><span class="token function">newTabButton</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1749356814%2FFunctions%2F-307683362" anchor-label="nextTabButton" id="-1749356814%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="next-tab-button.html"><span>next</span><wbr></wbr><span>Tab</span><wbr></wbr><span><span>Button</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1749356814%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="next-tab-button.html"><span class="token function">nextTabButton</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="242159381%2FFunctions%2F-307683362" anchor-label="onPause" id="242159381%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-pause.html"><span>on</span><wbr></wbr><span><span>Pause</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="242159381%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="on-pause.html"><span class="token function">onPause</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="304406662%2FFunctions%2F-307683362" anchor-label="onResume" id="304406662%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-resume.html"><span>on</span><wbr></wbr><span><span>Resume</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="304406662%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="on-resume.html"><span class="token function">onResume</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-861628050%2FFunctions%2F-307683362" anchor-label="previousTabButton" id="-861628050%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="previous-tab-button.html"><span>previous</span><wbr></wbr><span>Tab</span><wbr></wbr><span><span>Button</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-861628050%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="previous-tab-button.html"><span class="token function">previousTabButton</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2105585397%2FFunctions%2F-307683362" anchor-label="receiveFileUris" id="2105585397%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="receive-file-uris.html"><span>receive</span><wbr></wbr><span>File</span><wbr></wbr><span><span>Uris</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2105585397%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="receive-file-uris.html"><span class="token function">receiveFileUris</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">uris<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-array/index.html">Array</a><span class="token operator">&lt;</span><a href="https://developer.android.com/reference/kotlin/android/net/Uri.html">Uri</a><span class="token operator">&gt;</span><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1273453069%2FFunctions%2F-307683362" anchor-label="reload" id="-1273453069%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="reload.html"><span><span>reload</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1273453069%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="reload.html"><span class="token function">reload</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1446026099%2FFunctions%2F-307683362" anchor-label="search" id="1446026099%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="search.html"><span><span>search</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1446026099%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="search.html"><span class="token function">search</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">urlOrText<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">engine<span class="token operator">: </span><a href="-search-engine/index.html">SearchEngine</a><span class="token operator"> = </span>SearchEngine.Google</span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1374424066%2FFunctions%2F-307683362" anchor-label="setDarkMode" id="-1374424066%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-dark-mode.html"><span>set</span><wbr></wbr><span>Dark</span><wbr></wbr><span><span>Mode</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1374424066%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="set-dark-mode.html"><span class="token function">setDarkMode</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">enabled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-827672498%2FFunctions%2F-307683362" anchor-label="setOnLongClickListener" id="-827672498%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-on-long-click-listener.html"><span>set</span><wbr></wbr><span>On</span><wbr></wbr><span>Long</span><wbr></wbr><span>Click</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-827672498%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="set-on-long-click-listener.html"><span class="token function">setOnLongClickListener</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">onHitTest<span class="token operator">: </span><span class="token punctuation">(</span>type<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-ınt/index.html">Int</a><span class="token punctuation">, </span>urlOrMedia<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1351314856%2FFunctions%2F-307683362" anchor-label="stopLoading" id="-1351314856%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="stop-loading.html"><span>stop</span><wbr></wbr><span><span>Loading</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1351314856%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="stop-loading.html"><span class="token function">stopLoading</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1921361641%2FFunctions%2F-307683362" anchor-label="useSystemDownloadManager" id="1921361641%2FFunctions%2F-307683362" data-filterable-set=":AndroViews/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":AndroViews/release" data-filterable-set=":AndroViews/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="use-system-download-manager.html"><span>use</span><wbr></wbr><span>System</span><wbr></wbr><span>Download</span><wbr></wbr><span><span>Manager</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1921361641%2FFunctions%2F-307683362"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":AndroViews/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-browser-view/index.html">BrowserView</a><span class="token punctuation">.</span><a href="use-system-download-manager.html"><span class="token function">useSystemDownloadManager</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
