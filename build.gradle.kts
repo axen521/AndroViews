@@ -2,4 +2,5 @@
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.android.library) apply false
+    id("org.jetbrains.dokka") version "2.3.1" apply false
 }

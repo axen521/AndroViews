@@ -1,25 +1,58 @@
-# 🚀 AndroViews Core
-> **Declarative, Compose-like Android View DSL & Component Framework by AndroByte**
+<p align="center">
+  <h1 align="center">🚀 AndroViews</h1>
+  <p align="center">
+    <b>Declarative, Compose-like Android View DSL, Component & MVVM Framework</b>
+    <br />
+    <i>Build rich, reactive Android UIs on top of standard Android Views with Zero Compiler Overhead.</i>
+  </p>
+</p>
 
-[![JitPack](https://jitpack.io/v/axen521/AndroViews.svg)](https://jitpack.io/#axen521/AndroViews)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-blue.svg)](https://kotlinlang.org)
-[![Android](https://img.shields.io/badge/Android-Min%20SDK%2029-green.svg)](https://developer.android.com)
-
-**AndroViews** is a modern, lightweight, declarative UI framework built on top of standard Android `View` and `ConstraintLayout` systems. It allows you to build rich, reactive Android UIs using a Compose-like DSL without giving up standard View compatibility or suffering long compilation times.
+<p align="center">
+  <a href="https://jitpack.io/#axen521/AndroViews"><img src="https://jitpack.io/v/axen521/AndroViews.svg" alt="JitPack"></a>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.2.10-blue.svg" alt="Kotlin"></a>
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-Min%20SDK%2029-green.svg" alt="Android"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-orange.svg" alt="License"></a>
+</p>
 
 ---
 
-## ✨ Features
+## 📌 Table of Contents
+- [Why AndroViews?](#-why-androviews)
+- [Key Advantages](#-key-advantages)
+- [Installation](#-installation)
+- [Quick Start](#-quick-start)
+- [Core Modules & Features](#-core-modules--features)
+  - [1. Declarative UI Scope](#1-declarative-ui-scope)
+  - [2. Automated MVVM State Management](#2-automated-mvvm-state-management)
+  - [3. Screen Navigation Manager](#3-screen-navigation-manager)
+  - [4. FlexPlayer Video Component](#4-flexplayer-video-component)
+  - [5. Browser Component](#5-browser-component)
+  - [6. Skeleton Loading](#6-skeleton-loading)
+  - [7. 3D Parallax & Depth](#7-3d-parallax--depth)
+  - [8. Interactive Swipeable Cards](#8-interactive-swipeable-cards)
+- [HTML Documentation](#-html-documentation)
+- [License](#-license)
 
-- 🎨 **Declarative Scope DSL (`AndroViewScope`):** Build complex layouts with minimal boilerplate.
-- 🎬 **`FlexPlayerView`:** Full-featured Media3 / ExoPlayer wrapper with auto-hiding controls, seekbar sync, and fullscreen support.
-- 🌐 **`BrowserScreen` / `BrowserView`:** Built-in multi-tab web browser component with custom overlays and desktop mode.
-- 📱 **`ScreenManagerScope`:** Single-Activity navigation manager with BackStack, top/bottom bars, and screen transition animations.
-- 🌌 **3D Parallax (`DepthRoot`):** Sensor-driven 3D depth and tilt effects using device gyroscope.
-- ✨ **Shimmer Skeleton Loading (`ShimmerLayout`):** Built-in pulse and sliding glow loading animations.
-- 🃏 **`SwipeableCard`:** Real-time swipeable Tinder-style or dismissible cards with touch gestures.
-- 💡 **Visual Effects:** Neon `GlowCard`, notification `badge()`, `applyRatio()`, and lambda-based `setConstraints()`.
-- ⚡ **Zero Compiler Overhead:** Pure Kotlin extension-based architecture.
+---
+
+## 💡 Why AndroViews?
+
+**AndroViews** bridges the gap between classic Android `View` / `ConstraintLayout` systems and modern **Declarative UI (Compose)** paradigms.
+
+It provides a type-safe Kotlin DSL that eliminates XML boilerplate, drastically speeds up UI iteration, and introduces powerful built-in components (Video Player, Multi-Tab Browser, 3D Parallax, Navigation BackStack, Automatic MVVM) — **all without custom compiler plugins, heavy overhead, or breaking standard View compatibility.**
+
+---
+
+## ⚡ Key Advantages
+
+| Feature | Standard XML Views | Jetpack Compose | **AndroViews** |
+| :--- | :---: | :---: | :---: |
+| **Declarative Syntax** | ❌ No | ✅ Yes | ✅ **Yes (`AndroViewScope`)** |
+| **Compilation Speed** | ⚠️ Slow XML | ⚠️ Compiler Plugin | ⚡ **Blazing Fast (Pure Kotlin)** |
+| **Standard View Compatibility** | ✅ Native | ⚠️ AndroidView wrapper | ✅ **100% Native** |
+| **Automated MVVM State** | ❌ Manual ViewModel | ⚠️ Manual State | ⚡ **Built-in (`StateCollector`)** |
+| **Built-in Media Player & Browser** | ❌ Manual | ❌ Manual | 🎬 **Built-in Out of the Box** |
+| **3D Parallax & Motion Effects** | ❌ Complex | ⚠️ Complex | 🌌 **Single Line DSL** |
 
 ---
 
@@ -41,7 +74,7 @@ Add the dependency to your app `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.axen521:AndroViews:v1.0.2")
+    implementation("com.github.axen521:AndroViews:v1.0.3")
 }
 ```
 
@@ -49,17 +82,17 @@ dependencies {
 
 ## 🚀 Quick Start
 
-### 1. Basic Declarative UI
+Build full Android layouts declaratively inside any `ConstraintLayout` or `ViewGroup`:
 
 ```kotlin
 container.asScope {
-    val toast = Toast("Hey, welcome to AndroViews!")
+    val toast = Toast("Welcome to AndroViews!")
 
-    Txt("Hello World!") {
+    Txt("Hello, World!") {
         setCenterLocation(50, 20)
     }
 
-    Button("Show Toast", {
+    Button("Click Me", {
         setCenterLocation(50, 40)
     }) {
         toast.showText()
@@ -69,20 +102,38 @@ container.asScope {
 
 ---
 
-### 2. Attention Dialogs & Custom Toasts
+## 🧩 Core Modules & Features
+
+### 1. Declarative UI Scope
+Create nested rows, columns, cards, and custom views seamlessly:
 
 ```kotlin
-AttentionDialog(
-    title = "Permission Required",
-    description = "Do you accept the terms and conditions?",
-    agreeButtonText = "Agree",
-    agreeButtonOnclick = { Toast("Thank you for agreeing!") }
-)
+Column {
+    Row {
+        Image(R.drawable.avatar)
+        Txt("John Doe")
+    }
+    Button("Follow")
+}
 ```
 
----
+### 2. Automated MVVM State Management
+Automatically persist state across configuration changes (screen rotations) and execute async data recipes:
 
-### 3. Screen Navigation (`ScreenManagerScope`)
+```kotlin
+val timeState = stateCollector.createState(id = 1, initialValue = 0L) {
+    System.currentTimeMillis() - startTime
+}
+
+container.asScope {
+    Txt("Time Elapsed: 0").modifyWithState(timeState) { time ->
+        text("Time Elapsed: $time")
+    }
+}
+```
+
+### 3. Screen Navigation Manager
+Single-Activity navigation with BackStack support, Top/Bottom bars, and transition animations:
 
 ```kotlin
 container.asScreenManager {
@@ -90,19 +141,14 @@ container.asScreenManager {
     var profileScreen: AndroViewScreen? = null
 
     Screens {
-        homeScreen = Screen {
-            Txt("Home Page")
-        }
-        profileScreen = Screen {
-            Txt("Profile Page")
-        }
+        homeScreen = Screen { Txt("Home Page") }
+        profileScreen = Screen { Txt("Profile Page") }
     }
 
     Bars {
         BottomBar {
             Row {
                 Button("Home") { navigateTo(homeScreen, NavigateAnimation.MoveLeft) }
-                Spacer(8.dp())
                 Button("Profile") { navigateTo(profileScreen, NavigateAnimation.MoveLeft) }
             }
         }
@@ -110,49 +156,69 @@ container.asScreenManager {
 }
 ```
 
----
-
-### 4. Media Player (`FlexPlayerView`)
+### 4. FlexPlayer Video Component
+Built-in ExoPlayer wrapper with auto-hiding controls, seekbar sync, and fullscreen frame switching:
 
 ```kotlin
 FlexPlayerView(
     fullScreenFrame = fullScreenFrame
-).flexPlayer.setSource(
-    "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4",
-    autoPlay = true
-)
+).flexPlayer.setSource("https://example.com/video.mp4", autoPlay = true)
 ```
 
----
+### 5. Browser Component
+Multi-tab web browser component with custom overlays and desktop mode toggle:
 
-### 5. Skeleton Loading (`ShimmerLayout`)
+```kotlin
+BrowserScreen(activity = this)
+```
+
+### 6. Skeleton Loading
+Pulse and sliding glow loading placeholders:
 
 ```kotlin
 ShimmerLayout {
     ShimmerView(
         modifier = { setCenterLocation(50, 20).setH(20.dp()).setW(LayParams.MatchParent) },
-        animation = ShimmerAnimation.alphaAnimation
-    )
-    ShimmerView(
-        modifier = { setCenterLocation(50, 80).setH(20.dp()).setW(LayParams.MatchParent) },
         animation = ShimmerAnimation.slidingGlowAnimation
     )
 }
 ```
 
----
+### 7. 3D Parallax & Depth
+Gyroscope-driven 3D depth tilt effects for spatial UIs:
 
-### 6. Interactive Swipeable Card (`SwipeableCard`)
+```kotlin
+DepthRoot(sensitivity = 1.5f) {
+    Card({ setCenterLocation(50, 50) }) {
+        Txt("Interactive 3D Depth Card")
+    }
+}
+```
+
+### 8. Interactive Swipeable Cards
+Tinder-style or dismissible cards with gesture callbacks:
 
 ```kotlin
 SwipeableCard(
-    modifier = { setCenterLocation(50, 50) },
     onSwipeRight = { Toast("Liked!") },
     onSwipeLeft = { Toast("Dismissed!") }
 ) {
-    Txt("Swipe Me Left or Right")
+    Txt("Swipe Left or Right")
 }
 ```
+
+---
+
+## 📄 HTML Documentation
+
+To generate interactive HTML documentation locally using Dokka:
+
+```bash
+./gradlew dokkaGenerateHtml
+```
+
+The output HTML documentation website will be generated in:
+`AndroViews/build/dokka/html`
 
 ---
 
