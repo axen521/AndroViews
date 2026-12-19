@@ -14,6 +14,7 @@ import androidx.core.content.res.ResourcesCompat
 import com.androbyte.androviews.SpToPx
 import com.androbyte.androviews.AndroView
 import com.androbyte.androviews.FloatValue
+import com.androbyte.androviews.sp
 
 class AndroViewTxt(override val view: TextView) : AndroView(view) {
     fun text(str: String): AndroViewTxt {
@@ -81,4 +82,11 @@ class AndroViewTxt(override val view: TextView) : AndroView(view) {
         return this
     }
 
+}
+
+object Typography {
+    var titleLarge: FloatValue = 22f.sp()
+    var titleMedium: FloatValue = 16f.sp()
+    var bodyLarge: FloatValue = 14f.sp()
+    var bodySmall: FloatValue = 12f.sp()
 }

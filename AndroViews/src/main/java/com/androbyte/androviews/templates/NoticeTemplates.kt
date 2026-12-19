@@ -19,6 +19,7 @@ import com.androbyte.androviews.androview.Layout.setSize
 import com.androbyte.androviews.androview.Layout.setW
 import com.androbyte.androviews.androview.setBackground
 import com.androbyte.androviews.androview.setBackgroundRes
+import com.androbyte.androviews.androview.setBackgroundTint
 import com.androbyte.androviews.androview.setCenterLocation
 import com.androbyte.androviews.androview.setConstraints
 import com.androbyte.androviews.dp
@@ -41,6 +42,8 @@ fun AndroViewScope.Toast(
     val card = Card { view = Txt(showText).view }
     val temp = AndroViewToast(view!!,card) // It is already added to the screen
     card.setCenterLocation(50,100).setMargins(bottom = 50.dp()).gone().contentPadding(36.dp(),10.dp())
+    card.radius(theme.toast.radius).cardBackgroundColor(theme.toast.backgroundColor)
+    temp.textColor(theme.toast.textColor)
     temp.modifier()
     if (showText != "") {
         temp.showText()
@@ -78,6 +81,7 @@ fun AndroViewScope.Badge(toAndroView: AndroView, modifier: AndroViewBadge.() -> 
     androView.addAndroView(temp)
     val elevation = toAndroView.view.elevation + 10f
     temp.setBackgroundRes(R.drawable.badge_background).elevation(elevation).setSize(8.dp()).setConstraints(onlyInitThese = true, end = {toEnd(toAndroView)}, top = {toTop(toAndroView)})
+    temp.setBackgroundTint(theme.badge.backgroundColor)
     temp.modifier()
     return temp
 }
@@ -89,6 +93,7 @@ fun AndroViewScope.Badge(toAndroView: AndroView,count:Int, modifier: AndroViewBa
     androView.addAndroView(temp)
     val elevation = toAndroView.view.elevation + 10f
     temp.setBackgroundRes(R.drawable.badge_background).elevation(elevation).setSize(16.dp()).setConstraints(onlyInitThese = true, end = {toEnd(toAndroView)}, top = {toTop(toAndroView)})
+    temp.setBackgroundTint(theme.badge.backgroundColor).view.setTextColor(theme.badge.textColor)
     temp.modifier()
     return temp
 }

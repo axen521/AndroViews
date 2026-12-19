@@ -2,6 +2,7 @@ package com.androbyte.androviews
 
 import android.view.View
 import com.androbyte.androviews.androview.setBackground
+import com.androbyte.androviews.androview.setBackgroundTint
 import com.androbyte.androviews.types.shimmer.AndroViewShimmerLayout
 import com.androbyte.androviews.types.shimmer.AndroViewShimmerView
 
@@ -14,6 +15,7 @@ class ShimmerLayoutScope(override val androView: AndroViewShimmerLayout,theme: T
         val temp = AndroViewShimmerView(view)
         view.setBackgroundResource(R.drawable.clipped_background)
         androView.addAndroView(temp)
+        temp.setBackgroundTint(theme.shimmer.viewBackgroundColor).slidingHighlightColor = theme.shimmer.slidingHighlightColor
         temp.modifier()
         androView.addChild(temp)
         if (animation is ShimmerAnimation.AlphaAnimation) temp.startAlphaAnimation(animation.speed)

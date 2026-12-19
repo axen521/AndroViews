@@ -17,7 +17,7 @@ fun AndroViewScope.ShimmerLayout(
     val view = ConstraintLayout(context)
     val temp = AndroViewShimmerLayout(view)
     androView.addAndroView(temp)
-    temp.setBackground(Color.BLACK).setSize(LayParams.MatchParent).elevation(100F)
+    temp.setBackground(theme.shimmer.backgroundColor).setSize(LayParams.MatchParent).elevation(100F)
     temp.modifier()
     ShimmerLayoutScope(temp,theme).content()
     return temp

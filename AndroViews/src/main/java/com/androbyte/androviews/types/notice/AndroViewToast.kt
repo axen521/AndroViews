@@ -31,4 +31,7 @@ class AndroViewToast(override val view: TextView,val card: AndroViewCard): Andro
         }
 
     }
+    fun textColor(color:Int){
+        view.setTextColor(color)
+    }
 }

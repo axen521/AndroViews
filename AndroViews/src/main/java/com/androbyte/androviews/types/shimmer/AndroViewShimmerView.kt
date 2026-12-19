@@ -9,12 +9,14 @@ import android.graphics.Paint
 import android.graphics.PixelFormat
 import android.graphics.Shader
 import android.graphics.drawable.Drawable
+import android.text.Highlights
 import android.view.View
 import com.androbyte.androviews.AndroView
 
 class AndroViewShimmerView(view: View) : AndroView(view) {
     private var alphaAnimator: ValueAnimator? = null
     private var slidingGlowAnimator: ValueAnimator? = null
+    var slidingHighlightColor: Int = Color.argb(0.85f, 1f, 1f, 1f)
 
     fun startAlphaAnimation(speed:Float = 1f){
         stopAnimation()
@@ -36,7 +38,7 @@ class AndroViewShimmerView(view: View) : AndroView(view) {
         stopAnimation()
         view.post {
             view.clipToOutline = true
-            val drawable = ShineDrawable()
+            val drawable = ShineDrawable(slidingHighlightColor)
             view.foreground = drawable
             drawable.setBounds(0, 0, view.width, view.height)
 
@@ -60,7 +62,7 @@ class AndroViewShimmerView(view: View) : AndroView(view) {
     }
 }
 
-private class ShineDrawable : Drawable() {
+private class ShineDrawable(val slidingHighlightColor: Int) : Drawable() {
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private var progress = 0f
 
@@ -80,7 +82,7 @@ private class ShineDrawable : Drawable() {
             startX, 0f, startX + shineWidth, 0f,
             intArrayOf(
                 Color.TRANSPARENT,
-                Color.argb(0.85f, 1f, 1f, 1f),
+                slidingHighlightColor,
                 Color.TRANSPARENT
             ),
             floatArrayOf(0f, 0.5f, 1f),

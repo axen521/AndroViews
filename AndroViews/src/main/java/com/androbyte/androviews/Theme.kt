@@ -1,11 +1,7 @@
 package com.androbyte.androviews
 
 import android.graphics.Color
-import com.androbyte.androviews.androview.setBackground
-import com.androbyte.androviews.androview.setBackgroundTint
-import com.androbyte.androviews.types.*
-import com.androbyte.androviews.types.layout.AndroViewCard
-import com.androbyte.androviews.types.layout.AndroViewRoot
+import androidx.core.graphics.toColorInt
 
 class Theme {
     val button = Button()
@@ -14,7 +10,9 @@ class Theme {
     val card = Card()
     val root = Root()
     val flexPlayerView = FlexPlayerView()
-
+    val toast = Toast()
+    val shimmer = Shimmer()
+    val badge = Badge()
     data class Button(
         var backgroundColor : Int = Color.BLACK,
         var radius : Float = 70f,
@@ -55,4 +53,37 @@ class Theme {
     data class FlexPlayerView (
         var commonTintColor: Int = Color.WHITE
     )
+
+    data class Toast(
+        var backgroundColor: Int = Color.BLACK,
+        var textColor: Int = Color.WHITE,
+        var radius: Float = 36f
+    )
+
+    data class Shimmer(
+        var backgroundColor: Int = Color.BLACK,
+        var viewBackgroundColor: Int = "#3f3f3f".toColorInt(),
+        var slidingHighlightColor: Int = Color.argb(0.85f, 1f, 1f, 1f)
+    )
+
+    data class Badge(
+        var backgroundColor: Int = Color.RED,
+        var textColor: Int = Color.WHITE
+    )
+    companion object {
+        fun dark() = Theme().apply {
+            root.backgroundColor = Color.parseColor("#121212")
+            card.backgroundColor = Color.parseColor("#1E1E1E")
+            txt.textColor = Color.WHITE
+            button.backgroundColor = Color.parseColor("#BB86FC")
+            button.textColor = Color.BLACK
+        }
+        fun light() = Theme().apply {
+            root.backgroundColor = Color.parseColor("#FAFAFA")
+            card.backgroundColor = Color.WHITE
+            txt.textColor = Color.parseColor("#212121")
+            button.backgroundColor = Color.parseColor("#6200EE")
+            button.textColor = Color.WHITE
+        }
+    }
 }
